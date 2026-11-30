@@ -9,24 +9,28 @@
 <meta name="apple-mobile-web-app-title" content="Recipes">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 <div class="wrap">
   <section id="list-view">
     <header class="top">
-      <a class="home" href="../">&larr; Home</a>
+      <div class="bar"><a class="home" href="../">&larr; Home</a><span id="list-link"></span></div>
       <h1>Recipes</h1>
     </header>
     <nav class="tabs" id="tabs" role="tablist" aria-label="Cooking style"></nav>
     <p class="style-note" id="style-note"></p>
     <div class="chips" id="chips" aria-label="Filter recipes"></div>
+    <p class="empty" id="empty" hidden>No recipes here yet. Ask Claude in chat to add some.</p>
     <ul class="grid" id="grid"></ul>
   </section>
 
   <article id="recipe-view" hidden></article>
+  <section id="shop-view" hidden></section>
   <p id="error" hidden>Couldn't load the recipes. Check your connection and reload.</p>
 </div>
-<script src="js/main.js"></script>
+<script src="js/quantities.js?v=2"></script>
+<script src="js/mine.js?v=2"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

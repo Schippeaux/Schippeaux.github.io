@@ -3,7 +3,23 @@
   {
    "id": "pressure-cooker",
    "name": "Pressure Cooker",
-   "note": "Times are for a 6 L electric pressure cooker. Allow about 10-15 minutes extra to come up to pressure (included in totals)."
+   "note": "Written for a 5.7 L electric pressure cooker. Totals include about 10-15 minutes to come up to pressure.",
+   "cooker": {
+    "litres": 5.7,
+    "minLiquidMl": 375
+   }
+  },
+  {
+   "id": "wok",
+   "name": "Wok"
+  },
+  {
+   "id": "stovetop",
+   "name": "Stovetop"
+  },
+  {
+   "id": "salads",
+   "name": "Salads"
   }
  ],
  "recipes": [
@@ -13,7 +29,6 @@
    "title": "Dal makhani",
    "diet": "vegetarian",
    "cuisine": "Indian",
-   "serves": "6",
    "prep": "15 min + overnight soak",
    "pressure": "35 min, high",
    "release": "Natural",
@@ -23,31 +38,31 @@
     {
      "group": "Lentils",
      "items": [
-      "200 g whole black urad dal",
-      "50 g dried red kidney beans",
-      "900 ml water",
-      "1 tsp salt",
-      "1 tbsp grated ginger",
-      "3 garlic cloves, crushed"
+      "{200} g whole black urad dal",
+      "{50} g dried red kidney beans",
+      "{900} ml water",
+      "{1} tsp salt",
+      "{1} tbsp grated ginger",
+      "{3} garlic {clove|cloves}, crushed"
      ]
     },
     {
      "group": "To finish",
      "items": [
-      "40 g butter",
-      "1 onion, finely chopped",
-      "1 tsp cumin seeds",
-      "250 g tomato passata",
-      "2 tsp garam masala",
-      "1 tsp Kashmiri chilli powder",
-      "100 ml cream, plus extra to serve",
+      "{40} g butter",
+      "{1} {onion|onions}, finely chopped",
+      "{1} tsp cumin seeds",
+      "{250} g tomato passata",
+      "{2} tsp garam masala",
+      "{1} tsp Kashmiri chilli powder",
+      "{100} ml cream, plus extra to serve",
       "Coriander leaves"
      ]
     }
    ],
    "steps": [
     "Soak the urad dal and kidney beans in plenty of water for at least 8 hours. Drain and rinse.",
-    "Put them in the cooker with the 900 ml water, salt, ginger and garlic.",
+    "Put them in the cooker with the {900} ml water, salt, ginger and garlic.",
     "Cook on high pressure for 35 minutes, then let the pressure release naturally (about 20 minutes). The kidney beans must be completely soft, with no firm centre.",
     "While that cooks, melt the butter in a pan and fry the cumin seeds for 30 seconds. Add the onion and cook until deep golden.",
     "Add the passata, garam masala and chilli. Simmer for 8 minutes until thick.",
@@ -60,6 +75,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 1.4,
+    "line": "half",
+    "liquidMl": 900
    }
   },
   {
@@ -68,7 +89,6 @@
    "title": "Silky hummus",
    "diet": "vegetarian",
    "cuisine": "Levantine",
-   "serves": "6",
    "prep": "15 min + overnight soak",
    "pressure": "30 min, high",
    "release": "Natural (full)",
@@ -78,20 +98,20 @@
     {
      "group": "Chickpeas",
      "items": [
-      "200 g dried chickpeas",
-      "1/2 tsp bicarbonate of soda",
-      "1.25 L water",
-      "1 tsp neutral oil"
+      "{200} g dried chickpeas",
+      "{1/2} tsp bicarbonate of soda",
+      "{1.25} L water",
+      "{1} tsp neutral oil"
      ]
     },
     {
      "group": "Hummus",
      "items": [
-      "150 g tahini",
-      "60 ml lemon juice",
-      "1 small garlic clove",
-      "1 tsp salt",
-      "3-4 tbsp iced water",
+      "{150} g tahini",
+      "{60} ml lemon juice",
+      "{1} small garlic {clove|cloves}",
+      "{1} tsp salt",
+      "{3}-{4} tbsp iced water",
       "Olive oil and paprika to serve"
      ]
     }
@@ -111,6 +131,12 @@
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 1.7,
+    "line": "half",
+    "liquidMl": 1250
    }
   },
   {
@@ -119,7 +145,6 @@
    "title": "Mujadara",
    "diet": "vegetarian",
    "cuisine": "Lebanese",
-   "serves": "6",
    "prep": "15 min",
    "pressure": "6 min + 5 min, high",
    "release": "Quick, then natural 10 min",
@@ -129,20 +154,20 @@
     {
      "group": "Onions",
      "items": [
-      "3 large brown onions, thinly sliced",
-      "80 ml olive oil",
-      "1/2 tsp salt"
+      "{3} large brown {onion|onions}, thinly sliced",
+      "{80} ml olive oil",
+      "{1/2} tsp salt"
      ]
     },
     {
      "group": "Lentils and rice",
      "items": [
-      "200 g brown lentils, rinsed",
-      "625 ml water",
-      "1 tsp salt",
-      "300 g basmati rice, rinsed",
-      "1 1/2 tsp ground cumin",
-      "1/2 tsp ground cinnamon"
+      "{200} g brown lentils, rinsed",
+      "{625} ml water",
+      "{1} tsp salt",
+      "{300} g basmati rice, rinsed",
+      "{1 1/2} tsp ground cumin",
+      "{1/2} tsp ground cinnamon"
      ]
     },
     {
@@ -157,8 +182,8 @@
    "steps": [
     "Using sauté (or a wide pan), fry the onions in the oil with the salt for 20-25 minutes, stirring, until deep brown. Lift out, keeping the oil. If using the cooker, deglaze with a splash of water and scrape the base clean.",
     "Add the lentils, water and salt. Cook on high pressure for 6 minutes, then quick release.",
-    "Drain the lentils, saving the liquid. Top the liquid up with water to 500 ml.",
-    "Return the lentils to the pot with the rice, the 500 ml liquid, spices, 2 tbsp onion oil and a third of the onions. Level the surface.",
+    "Drain the lentils, saving the liquid. Top the liquid up with water to {500} ml.",
+    "Return the lentils to the pot with the rice, the {500} ml liquid, spices, {2} tbsp onion oil and a third of the onions. Level the surface.",
     "Cook on high pressure for 5 minutes. Let it release naturally for 10 minutes, then release the rest.",
     "Fluff with a fork. Top with the remaining onions and parsley, and serve with yoghurt and lemon."
    ],
@@ -168,6 +193,12 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 1.3,
+    "line": "half",
+    "liquidMl": 500
    }
   },
   {
@@ -176,7 +207,6 @@
    "title": "Black bean tacos",
    "diet": "vegetarian",
    "cuisine": "Mexican",
-   "serves": "4-6",
    "prep": "15 min + overnight soak",
    "pressure": "12 min, high",
    "release": "Natural 20 min",
@@ -186,31 +216,31 @@
     {
      "group": "Beans",
      "items": [
-      "400 g dried black beans",
-      "1 onion, halved",
-      "4 garlic cloves",
-      "2 bay leaves",
-      "2 tsp ground cumin",
-      "1 dried ancho chilli (optional)",
-      "1 tbsp oil",
-      "1.2 L water",
-      "1 1/2 tsp salt"
+      "{400} g dried black beans",
+      "{1} {onion|onions}, halved",
+      "{4} garlic {clove|cloves}",
+      "{2} bay {leaf|leaves}",
+      "{2} tsp ground cumin",
+      "{1} dried ancho {chilli|chillies} (optional)",
+      "{1} tbsp oil",
+      "{1.2} L water",
+      "{1 1/2} tsp salt"
      ]
     },
     {
      "group": "Pickled onion",
      "items": [
-      "1 red onion, thinly sliced",
-      "80 ml lime juice",
-      "1/2 tsp salt"
+      "{1} red {onion|onions}, thinly sliced",
+      "{80} ml lime juice",
+      "{1/2} tsp salt"
      ]
     },
     {
      "group": "To serve",
      "items": [
-      "12 corn tortillas",
-      "2 avocados",
-      "100 g feta",
+      "{12} corn {tortilla|tortillas}",
+      "{2} {avocado|avocados}",
+      "{100} g feta",
       "Coriander",
       "Hot sauce"
      ]
@@ -232,6 +262,12 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 2.2,
+    "line": "half",
+    "liquidMl": 1200
    }
   },
   {
@@ -240,7 +276,6 @@
    "title": "Mushroom risotto",
    "diet": "vegetarian",
    "cuisine": "Italian",
-   "serves": "4",
    "prep": "20 min",
    "pressure": "6 min, high",
    "release": "Quick",
@@ -250,23 +285,23 @@
     {
      "group": "Mushrooms",
      "items": [
-      "20 g dried porcini",
-      "250 ml boiling water",
-      "400 g mixed mushrooms, sliced",
-      "2 tbsp olive oil",
-      "2 thyme sprigs"
+      "{20} g dried porcini",
+      "{250} ml boiling water",
+      "{400} g mixed mushrooms, sliced",
+      "{2} tbsp olive oil",
+      "{2} thyme {sprig|sprigs}"
      ]
     },
     {
      "group": "Risotto",
      "items": [
-      "1 onion, finely chopped",
-      "2 garlic cloves, crushed",
-      "300 g arborio rice",
-      "125 ml dry white wine",
-      "500 ml vegetable stock",
-      "40 g butter",
-      "50 g vegetarian parmesan-style cheese, grated",
+      "{1} {onion|onions}, finely chopped",
+      "{2} garlic {clove|cloves}, crushed",
+      "{300} g arborio rice",
+      "{125} ml dry white wine",
+      "{500} ml vegetable stock",
+      "{40} g butter",
+      "{50} g vegetarian parmesan-style cheese, grated",
       "Parsley to serve"
      ]
     }
@@ -288,6 +323,12 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.4,
+    "line": "half",
+    "liquidMl": 875
    }
   },
   {
@@ -296,7 +337,6 @@
    "title": "Roast-spiced pumpkin soup",
    "diet": "vegetarian",
    "cuisine": "Australian",
-   "serves": "6",
    "prep": "20 min",
    "pressure": "8 min, high",
    "release": "Natural 5 min, then quick",
@@ -306,20 +346,20 @@
     {
      "group": "Soup",
      "items": [
-      "30 g butter",
-      "1 onion, chopped",
-      "2 garlic cloves",
-      "2 tsp ground cumin",
-      "1 tsp ground coriander",
-      "1.2 kg Kent pumpkin, peeled, in 4 cm chunks",
-      "1 potato, peeled and chopped",
-      "750 ml vegetable stock"
+      "{30} g butter",
+      "{1} {onion|onions}, chopped",
+      "{2} garlic {clove|cloves}",
+      "{2} tsp ground cumin",
+      "{1} tsp ground coriander",
+      "{1.2} kg Kent pumpkin, peeled, in 4 cm chunks",
+      "{1} {potato|potatoes}, peeled and chopped",
+      "{750} ml vegetable stock"
      ]
     },
     {
      "group": "To serve",
      "items": [
-      "80 ml cream",
+      "{80} ml cream",
       "Toasted pepitas",
       "Crusty bread"
      ]
@@ -339,6 +379,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 2.4,
+    "line": "twothirds",
+    "liquidMl": 750
    }
   },
   {
@@ -347,7 +393,6 @@
    "title": "Beetroot borscht",
    "diet": "vegetarian",
    "cuisine": "Ukrainian",
-   "serves": "6",
    "prep": "25 min",
    "pressure": "10 min, high",
    "release": "Natural 10 min",
@@ -357,24 +402,24 @@
     {
      "group": "Soup",
      "items": [
-      "2 tbsp oil",
-      "1 onion, chopped",
-      "2 carrots, grated",
-      "500 g beetroot, peeled and grated",
-      "2 tbsp tomato paste",
-      "3 garlic cloves, crushed",
-      "2 potatoes, diced",
-      "250 g cabbage, shredded",
-      "400 g tin diced tomatoes",
-      "1.25 L vegetable stock",
-      "2 bay leaves"
+      "{2} tbsp oil",
+      "{1} {onion|onions}, chopped",
+      "{2} {carrot|carrots}, grated",
+      "{500} g beetroot, peeled and grated",
+      "{2} tbsp tomato paste",
+      "{3} garlic {clove|cloves}, crushed",
+      "{2} {potato|potatoes}, diced",
+      "{250} g cabbage, shredded",
+      "{400} g tin diced tomatoes",
+      "{1.25} L vegetable stock",
+      "{2} bay {leaf|leaves}"
      ]
     },
     {
      "group": "To finish",
      "items": [
-      "1-2 tbsp red wine vinegar",
-      "1 tsp sugar",
+      "{1}-{2} tbsp red wine vinegar",
+      "{1} tsp sugar",
       "Chopped dill",
       "Sour cream",
       "Rye bread"
@@ -395,6 +440,12 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 3.0,
+    "line": "twothirds",
+    "liquidMl": 1650
    }
   },
   {
@@ -403,7 +454,6 @@
    "title": "Vegetable and chickpea tagine",
    "diet": "vegetarian",
    "cuisine": "Moroccan",
-   "serves": "6",
    "prep": "25 min",
    "pressure": "3 min, high",
    "release": "Quick",
@@ -413,26 +463,26 @@
     {
      "group": "Tagine",
      "items": [
-      "2 tbsp olive oil",
-      "1 red onion, sliced",
-      "3 garlic cloves, crushed",
-      "1 1/2 tbsp ras el hanout",
-      "1 cinnamon stick",
-      "400 g tin diced tomatoes",
-      "250 ml vegetable stock",
-      "2 carrots, in thick rounds",
-      "400 g sweet potato, in 4 cm chunks",
-      "1 eggplant, in 4 cm chunks",
-      "400 g tin chickpeas, drained",
-      "80 g dried apricots",
-      "2 zucchini, in thick slices"
+      "{2} tbsp olive oil",
+      "{1} red {onion|onions}, sliced",
+      "{3} garlic {clove|cloves}, crushed",
+      "{1 1/2} tbsp ras el hanout",
+      "{1} cinnamon {stick|sticks}",
+      "{400} g tin diced tomatoes",
+      "{250} ml vegetable stock",
+      "{2} {carrot|carrots}, in thick rounds",
+      "{400} g sweet potato, in 4 cm chunks",
+      "{1} {eggplant|eggplants}, in 4 cm chunks",
+      "{400} g tin chickpeas, drained",
+      "{80} g dried apricots",
+      "{2} zucchini, in thick slices"
      ]
     },
     {
      "group": "To serve",
      "items": [
-      "1/2 preserved lemon, rind chopped",
-      "80 g green olives",
+      "{1/2} preserved lemon, rind chopped",
+      "{80} g green olives",
       "Coriander",
       "Couscous"
      ]
@@ -452,6 +502,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Tagine.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 3.0,
+    "line": "twothirds",
+    "liquidMl": 650
    }
   },
   {
@@ -460,7 +516,6 @@
    "title": "Japanese vegetable curry",
    "diet": "vegetarian",
    "cuisine": "Japanese",
-   "serves": "4-6",
    "prep": "20 min",
    "pressure": "5 min, high",
    "release": "Quick",
@@ -470,15 +525,15 @@
     {
      "group": "Curry",
      "items": [
-      "1 tbsp oil",
-      "2 onions, sliced",
-      "2 carrots, in chunks",
-      "3 potatoes, in 4 cm chunks",
-      "200 g shiitake or button mushrooms",
-      "1 apple, grated",
-      "600 ml water",
-      "1 tbsp soy sauce",
-      "100 g vegetarian Japanese curry roux blocks"
+      "{1} tbsp oil",
+      "{2} {onion|onions}, sliced",
+      "{2} {carrot|carrots}, in chunks",
+      "{3} {potato|potatoes}, in 4 cm chunks",
+      "{200} g shiitake or button mushrooms",
+      "{1} {apple|apples}, grated",
+      "{600} ml water",
+      "{1} tbsp soy sauce",
+      "{100} g vegetarian Japanese curry roux blocks"
      ]
     },
     {
@@ -506,6 +561,12 @@
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:CURRY-SHOP-C-and-C---Steamed-Vegetable-Curry---2025.jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 2.4,
+    "line": "twothirds",
+    "liquidMl": 600
    }
   },
   {
@@ -514,7 +575,6 @@
    "title": "Cinnamon rice pudding",
    "diet": "vegetarian",
    "cuisine": "Dessert",
-   "serves": "6",
    "prep": "5 min",
    "pressure": "5 min, high",
    "release": "Natural 10 min",
@@ -524,15 +584,15 @@
     {
      "group": "Pudding",
      "items": [
-      "200 g arborio rice",
-      "375 ml water",
+      "{200} g arborio rice",
+      "{375} ml water",
       "Pinch of salt",
-      "600 ml full-cream milk",
-      "70 g caster sugar",
-      "1 cinnamon stick",
+      "{600} ml full-cream milk",
+      "{70} g caster sugar",
+      "{1} cinnamon {stick|sticks}",
       "Strip of lemon peel",
-      "1 tsp vanilla extract",
-      "20 g butter"
+      "{1} tsp vanilla extract",
+      "{20} g butter"
      ]
     },
     {
@@ -557,6 +617,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 1.4,
+    "line": "half",
+    "liquidMl": 375
    }
   },
   {
@@ -565,7 +631,6 @@
    "title": "Beef rendang",
    "diet": "beef",
    "cuisine": "Indonesian",
-   "serves": "6",
    "prep": "30 min",
    "pressure": "35 min, high",
    "release": "Natural 15 min",
@@ -575,30 +640,30 @@
     {
      "group": "Spice paste",
      "items": [
-      "8 red shallots",
-      "5 garlic cloves",
-      "4 cm ginger",
-      "4 cm galangal",
-      "10 dried red chillies, soaked",
-      "2 lemongrass stalks, white part",
-      "2 tsp ground coriander",
-      "1 tsp ground cumin",
-      "1 tsp ground turmeric"
+      "{8} red {shallot|shallots}",
+      "{5} garlic {clove|cloves}",
+      "{4} cm ginger",
+      "{4} cm galangal",
+      "{10} dried red {chilli|chillies}, soaked",
+      "{2} lemongrass {stalk|stalks}, white part",
+      "{2} tsp ground coriander",
+      "{1} tsp ground cumin",
+      "{1} tsp ground turmeric"
      ]
     },
     {
      "group": "Curry",
      "items": [
-      "2 tbsp oil",
-      "1.2 kg chuck steak, in 4 cm cubes",
-      "400 ml coconut milk",
-      "1 cinnamon stick",
-      "3 star anise",
-      "6 makrut lime leaves",
-      "1 tbsp tamarind puree",
-      "1 tbsp palm sugar",
-      "1 1/2 tsp salt",
-      "50 g desiccated coconut"
+      "{2} tbsp oil",
+      "{1.2} kg chuck steak, in 4 cm cubes",
+      "{400} ml coconut milk",
+      "{1} cinnamon {stick|sticks}",
+      "{3} star anise",
+      "{6} makrut lime {leaf|leaves}",
+      "{1} tbsp tamarind puree",
+      "{1} tbsp palm sugar",
+      "{1 1/2} tsp salt",
+      "{50} g desiccated coconut"
      ]
     }
    ],
@@ -618,6 +683,12 @@
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rendang_daging_sapi_asli_Padang.JPG"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 1.8,
+    "line": "twothirds",
+    "liquidMl": 400
    }
   },
   {
@@ -626,7 +697,6 @@
    "title": "Beef bourguignon",
    "diet": "beef",
    "cuisine": "French",
-   "serves": "6",
    "prep": "30 min",
    "pressure": "35 min, high",
    "release": "Natural 15 min",
@@ -636,25 +706,25 @@
     {
      "group": "Braise",
      "items": [
-      "1.2 kg chuck steak, in 5 cm pieces",
-      "2 tbsp olive oil",
-      "1 onion, chopped",
-      "2 carrots, in thick rounds",
-      "3 garlic cloves, crushed",
-      "2 tbsp tomato paste",
-      "375 ml pinot noir",
-      "250 ml beef stock",
-      "4 thyme sprigs",
-      "2 bay leaves"
+      "{1.2} kg chuck steak, in 5 cm pieces",
+      "{2} tbsp olive oil",
+      "{1} {onion|onions}, chopped",
+      "{2} {carrot|carrots}, in thick rounds",
+      "{3} garlic {clove|cloves}, crushed",
+      "{2} tbsp tomato paste",
+      "{375} ml pinot noir",
+      "{250} ml beef stock",
+      "{4} thyme {sprig|sprigs}",
+      "{2} bay {leaf|leaves}"
      ]
     },
     {
      "group": "To finish",
      "items": [
-      "30 g butter",
-      "250 g pickling onions or shallots, peeled",
-      "300 g button mushrooms, halved",
-      "2 tbsp cornflour mixed with 2 tbsp water",
+      "{30} g butter",
+      "{250} g pickling onions or shallots, peeled",
+      "{300} g button mushrooms, halved",
+      "{2} tbsp cornflour mixed with {2} tbsp water",
       "Parsley",
       "Mash or crusty bread"
      ]
@@ -676,6 +746,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Beef_bourguignon_NYT.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 2.2,
+    "line": "twothirds",
+    "liquidMl": 625
    }
   },
   {
@@ -684,7 +760,6 @@
    "title": "Beef barbacoa",
    "diet": "beef",
    "cuisine": "Mexican",
-   "serves": "6-8",
    "prep": "20 min",
    "pressure": "55 min, high",
    "release": "Natural 15 min",
@@ -694,23 +769,23 @@
     {
      "group": "Sauce",
      "items": [
-      "3 chipotles in adobo, plus 2 tbsp sauce",
-      "4 garlic cloves",
-      "60 ml lime juice",
-      "2 tbsp apple cider vinegar",
-      "2 tsp ground cumin",
-      "2 tsp dried oregano",
-      "1/4 tsp ground cloves",
-      "2 tsp salt",
-      "200 ml beef stock"
+      "{3} {chipotle|chipotles} in adobo, plus {2} tbsp sauce",
+      "{4} garlic {clove|cloves}",
+      "{60} ml lime juice",
+      "{2} tbsp apple cider vinegar",
+      "{2} tsp ground cumin",
+      "{2} tsp dried oregano",
+      "{1/4} tsp ground cloves",
+      "{2} tsp salt",
+      "{300} ml beef stock"
      ]
     },
     {
      "group": "Beef and serving",
      "items": [
-      "1.2 kg chuck steak, in 6 large pieces",
-      "1 tbsp oil",
-      "2 bay leaves",
+      "{1.2} kg chuck steak, in 6 large pieces",
+      "{1} tbsp oil",
+      "{2} bay {leaf|leaves}",
       "Tortillas",
       "Diced onion, coriander and lime wedges"
      ]
@@ -732,6 +807,12 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:BeefBarbTacos.JPG"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 1.7,
+    "line": "twothirds",
+    "liquidMl": 420
    }
   },
   {
@@ -740,7 +821,6 @@
    "title": "Beef shin ragù",
    "diet": "beef",
    "cuisine": "Italian",
-   "serves": "6",
    "prep": "25 min",
    "pressure": "45 min, high",
    "release": "Natural 15 min",
@@ -750,24 +830,24 @@
     {
      "group": "Ragù",
      "items": [
-      "1.2 kg boneless beef shin, in large chunks",
-      "2 tbsp olive oil",
-      "1 onion, finely chopped",
-      "1 carrot, finely chopped",
-      "2 celery stalks, finely chopped",
-      "3 garlic cloves, crushed",
-      "2 tbsp tomato paste",
-      "200 ml red wine",
-      "400 g tin whole tomatoes",
-      "200 ml beef stock",
-      "1 rosemary sprig",
-      "2 bay leaves"
+      "{1.2} kg boneless beef shin, in large chunks",
+      "{2} tbsp olive oil",
+      "{1} {onion|onions}, finely chopped",
+      "{1} {carrot|carrots}, finely chopped",
+      "{2} celery {stalk|stalks}, finely chopped",
+      "{3} garlic {clove|cloves}, crushed",
+      "{2} tbsp tomato paste",
+      "{200} ml red wine",
+      "{400} g tin whole tomatoes",
+      "{200} ml beef stock",
+      "{1} rosemary {sprig|sprigs}",
+      "{2} bay {leaf|leaves}"
      ]
     },
     {
      "group": "To serve",
      "items": [
-      "500 g pappardelle",
+      "{500} g pappardelle",
       "Parmesan",
       "Parsley"
      ]
@@ -788,6 +868,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Pappardelle_with_beef_cheek_ragu_at_Osteria_Epoca_Restaurant,_Yeronga,_Queensland,_2022.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 2.2,
+    "line": "twothirds",
+    "liquidMl": 800
    }
   },
   {
@@ -796,7 +882,6 @@
    "title": "Butter chicken",
    "diet": "chicken",
    "cuisine": "Indian",
-   "serves": "4-6",
    "prep": "20 min + 30 min marinade",
    "pressure": "8 min, high",
    "release": "Natural 5 min",
@@ -806,35 +891,35 @@
     {
      "group": "Marinade",
      "items": [
-      "800 g chicken thigh fillets, halved",
-      "150 g Greek yoghurt",
-      "1 tbsp garam masala",
-      "2 tsp ground cumin",
-      "2 tsp sweet paprika",
-      "1 tsp ground turmeric",
-      "1/2 tsp chilli powder",
-      "4 garlic cloves, crushed",
-      "1 tbsp grated ginger",
-      "1 1/2 tsp salt"
+      "{800} g chicken thigh fillets, halved",
+      "{150} g Greek yoghurt",
+      "{1} tbsp garam masala",
+      "{2} tsp ground cumin",
+      "{2} tsp sweet paprika",
+      "{1} tsp ground turmeric",
+      "{1/2} tsp chilli powder",
+      "{4} garlic {clove|cloves}, crushed",
+      "{1} tbsp grated ginger",
+      "{1 1/2} tsp salt"
      ]
     },
     {
      "group": "Sauce",
      "items": [
-      "50 g butter",
-      "1 onion, chopped",
-      "125 ml water",
-      "400 g tomato passata",
-      "125 ml cream",
-      "2 tsp sugar",
-      "1 tbsp dried fenugreek leaves",
+      "{50} g butter",
+      "{1} {onion|onions}, chopped",
+      "{125} ml water",
+      "{400} g tomato passata",
+      "{125} ml cream",
+      "{2} tsp sugar",
+      "{1} tbsp dried fenugreek leaves",
       "Rice or naan"
      ]
     }
    ],
    "steps": [
     "Mix the chicken with the marinade and leave for at least 30 minutes.",
-    "On sauté, cook the onion in 30 g of the butter until golden.",
+    "On sauté, cook the onion in {30} g of the butter until golden.",
     "Add the water and scrape the base clean. Add the chicken and marinade.",
     "Pour the passata over the top. Do not stir, which helps avoid a burn warning.",
     "Cook on high pressure for 8 minutes. Let it release naturally for 5 minutes, then release the rest.",
@@ -847,6 +932,12 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.6,
+    "line": "twothirds",
+    "liquidMl": 525
    }
   },
   {
@@ -855,7 +946,6 @@
    "title": "Hainanese chicken rice",
    "diet": "chicken",
    "cuisine": "Singaporean",
-   "serves": "4-6",
    "prep": "30 min",
    "pressure": "12 min + 4 min, high",
    "release": "Natural 10 min each",
@@ -865,31 +955,31 @@
     {
      "group": "Chicken",
      "items": [
-      "1.2 kg bone-in chicken thighs, skin on",
-      "1 L water",
-      "5 slices ginger",
-      "3 spring onions",
-      "2 tsp salt",
-      "1 tsp sesame oil"
+      "{1.2} kg bone-in chicken thighs, skin on",
+      "{1} L water",
+      "{5} {slice|slices} ginger",
+      "{3} spring {onion|onions}",
+      "{2} tsp salt",
+      "{1} tsp sesame oil"
      ]
     },
     {
      "group": "Rice",
      "items": [
-      "400 g jasmine rice, rinsed well",
-      "1 tbsp oil",
-      "3 garlic cloves, chopped",
-      "1 tbsp chopped ginger",
-      "450 ml of the chicken broth"
+      "{400} g jasmine rice, rinsed well",
+      "{1} tbsp oil",
+      "{3} garlic {clove|cloves}, chopped",
+      "{1} tbsp chopped ginger",
+      "{450} ml of the chicken broth"
      ]
     },
     {
      "group": "Sauce and serving",
      "items": [
-      "3 tbsp grated ginger",
-      "4 spring onions, finely chopped",
-      "80 ml neutral oil, heated",
-      "1/2 tsp salt",
+      "{3} tbsp grated ginger",
+      "{4} spring {onion|onions}, finely chopped",
+      "{80} ml neutral oil, heated",
+      "{1/2} tsp salt",
       "Chilli sauce",
       "Soy sauce",
       "Cucumber, sliced"
@@ -901,7 +991,7 @@
     "Cook on high pressure for 12 minutes. Let it release naturally for 10 minutes, then release the rest.",
     "Check the thickest piece reads 75°C. Plunge into iced water for 5 minutes, drain, rub with sesame oil, cover and refrigerate while the rice cooks.",
     "Strain and keep the broth. Rinse and dry the pot.",
-    "On sauté, fry the garlic and ginger in the oil, add the rice and stir for 1 minute. Add 450 ml broth and scrape the base clean.",
+    "On sauté, fry the garlic and ginger in the oil, add the rice and stir for 1 minute. Add {450} ml broth and scrape the base clean.",
     "Cook on high pressure for 4 minutes. Let it release naturally for 10 minutes, then release the rest.",
     "For the sauce, pour the hot oil over the ginger, spring onion and salt.",
     "Slice the chicken and serve over rice with cucumber, sauces and a cup of hot broth."
@@ -912,6 +1002,12 @@
     "licence": "CC BY 2.5",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 2.4,
+    "line": "twothirds",
+    "liquidMl": 450
    }
   },
   {
@@ -920,7 +1016,6 @@
    "title": "Chicken adobo",
    "diet": "chicken",
    "cuisine": "Filipino",
-   "serves": "4-6",
    "prep": "10 min",
    "pressure": "10 min, high",
    "release": "Natural 5 min",
@@ -930,15 +1025,15 @@
     {
      "group": "Adobo",
      "items": [
-      "1.2 kg bone-in chicken thighs and drumsticks",
-      "1 tbsp oil",
-      "8 garlic cloves, smashed",
-      "125 ml cane or white vinegar",
-      "80 ml soy sauce",
-      "60 ml water",
-      "3 bay leaves",
-      "1 tsp black peppercorns",
-      "1 tbsp brown sugar"
+      "{1.2} kg bone-in chicken thighs and drumsticks",
+      "{1} tbsp oil",
+      "{8} garlic {clove|cloves}, smashed",
+      "{125} ml cane or white vinegar",
+      "{80} ml soy sauce",
+      "{175} ml water",
+      "{3} bay {leaf|leaves}",
+      "{1} tsp black peppercorns",
+      "{1} tbsp brown sugar"
      ]
     },
     {
@@ -964,6 +1059,12 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.7,
+    "line": "twothirds",
+    "liquidMl": 380
    }
   },
   {
@@ -972,7 +1073,6 @@
    "title": "Chicken noodle soup",
    "diet": "chicken",
    "cuisine": "Classic",
-   "serves": "6",
    "prep": "20 min",
    "pressure": "12 min, high",
    "release": "Natural 10 min",
@@ -982,22 +1082,22 @@
     {
      "group": "Soup",
      "items": [
-      "1 tbsp olive oil",
-      "1 onion, diced",
-      "3 carrots, sliced",
-      "3 celery stalks, sliced",
-      "3 garlic cloves, sliced",
-      "1 kg bone-in chicken thighs, skin removed",
-      "1.75 L chicken stock or water",
-      "2 bay leaves",
-      "4 thyme sprigs"
+      "{1} tbsp olive oil",
+      "{1} {onion|onions}, diced",
+      "{3} {carrot|carrots}, sliced",
+      "{3} celery {stalk|stalks}, sliced",
+      "{3} garlic {clove|cloves}, sliced",
+      "{1} kg bone-in chicken thighs, skin removed",
+      "{1.75} L chicken stock or water",
+      "{2} bay {leaf|leaves}",
+      "{4} thyme {sprig|sprigs}"
      ]
     },
     {
      "group": "To finish",
      "items": [
-      "150 g dried egg noodles",
-      "1/2 lemon",
+      "{150} g dried egg noodles",
+      "{1/2} lemon",
       "Chopped parsley"
      ]
     }
@@ -1017,15 +1117,20 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup.jpg"
+   },
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 3.3,
+    "line": "twothirds",
+    "liquidMl": 1750
    }
   },
   {
    "id": "moqueca",
    "style": "pressure-cooker",
    "title": "Brazilian fish stew (moqueca)",
-   "diet": "fish",
+   "diet": "seafood",
    "cuisine": "Brazilian",
-   "serves": "4",
    "prep": "20 min + 20 min marinade",
    "pressure": "4 min, high (base only)",
    "release": "Quick",
@@ -1035,25 +1140,25 @@
     {
      "group": "Fish",
      "items": [
-      "700 g firm white fish (snapper, barramundi or ling), in large pieces",
-      "2 tbsp lime juice",
-      "2 garlic cloves, crushed",
-      "1 tsp salt"
+      "{700} g firm white fish (snapper, barramundi or ling), in large pieces",
+      "{2} tbsp lime juice",
+      "{2} garlic {clove|cloves}, crushed",
+      "{1} tsp salt"
      ]
     },
     {
      "group": "Base",
      "items": [
-      "2 tbsp olive oil",
-      "1 onion, sliced",
-      "1 red capsicum, sliced",
-      "1 yellow capsicum, sliced",
-      "3 garlic cloves, sliced",
-      "2 tsp sweet paprika",
-      "1 tsp ground cumin",
-      "400 g tin diced tomatoes",
-      "400 ml coconut milk",
-      "1 tbsp red palm oil (optional)"
+      "{2} tbsp olive oil",
+      "{1} {onion|onions}, sliced",
+      "{1} red {capsicum|capsicums}, sliced",
+      "{1} yellow {capsicum|capsicums}, sliced",
+      "{3} garlic {clove|cloves}, sliced",
+      "{2} tsp sweet paprika",
+      "{1} tsp ground cumin",
+      "{400} g tin diced tomatoes",
+      "{400} ml coconut milk",
+      "{1} tbsp red palm oil (optional)"
      ]
     },
     {
@@ -1079,15 +1184,20 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Moqueca_de_peixe.jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 2.0,
+    "line": "twothirds",
+    "liquidMl": 800
    }
   },
   {
    "id": "ginger-soy-salmon",
    "style": "pressure-cooker",
    "title": "Ginger soy salmon",
-   "diet": "fish",
+   "diet": "seafood",
    "cuisine": "Japanese-style",
-   "serves": "4",
    "prep": "10 min",
    "pressure": "4 min, low",
    "release": "Quick",
@@ -1097,20 +1207,20 @@
     {
      "group": "Salmon",
      "items": [
-      "4 salmon fillets (about 150 g each, 3 cm thick)",
-      "250 ml water",
-      "3 tbsp soy sauce",
-      "1 tbsp mirin",
-      "1 tbsp grated ginger",
-      "1 garlic clove, crushed",
-      "1 tsp sesame oil"
+      "{4} salmon {fillet|fillets} (about 150 g each, 3 cm thick)",
+      "375 ml water",
+      "{3} tbsp soy sauce",
+      "{1} tbsp mirin",
+      "{1} tbsp grated ginger",
+      "{1} garlic {clove|cloves}, crushed",
+      "{1} tsp sesame oil"
      ]
     },
     {
      "group": "To serve",
      "items": [
-      "4 baby bok choy, halved",
-      "2 spring onions, shredded",
+      "{4} baby bok choy, halved",
+      "{2} spring {onion|onions}, shredded",
       "Toasted sesame seeds",
       "Steamed rice"
      ]
@@ -1132,6 +1242,11 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Salmon_with_bok_choy,_carrot_and_ginger,_and_mushroom_-_Massachusetts.jpg"
+   },
+   "servings": 4,
+   "cooker": {
+    "maxServings": 4,
+    "maxReason": "One layer on the trivet fits about 4 fillets."
    }
   }
  ]
