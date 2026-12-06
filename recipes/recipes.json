@@ -1248,6 +1248,394 @@
     "maxServings": 4,
     "maxReason": "One layer on the trivet fits about 4 fillets."
    }
+  },
+  {
+   "id": "chicken-tikka-masala",
+   "style": "pressure-cooker",
+   "title": "Chicken tikka masala",
+   "diet": "chicken",
+   "cuisine": "Indian",
+   "prep": "15 min",
+   "pressure": "6 min, high",
+   "release": "Natural 5 min",
+   "total": "45 min",
+   "blurb": "Tender thighs in a jarred tikka masala sauce, finished with cream. Almost no work.",
+   "ingredients": [
+    {
+     "group": "Curry",
+     "items": [
+      "{800} g chicken thigh fillets, in 3 cm pieces",
+      "{1} tbsp oil",
+      "{1} {onion|onions}, finely chopped",
+      "{2} garlic {clove|cloves}, crushed",
+      "{1} tbsp grated ginger",
+      "{450} g Patak's tikka masala simmer sauce (1 jar)",
+      "{200} ml water"
+     ]
+    },
+    {
+     "group": "To finish",
+     "items": [
+      "{100} ml cream",
+      "{1} tsp garam masala",
+      "Coriander leaves",
+      "Steamed basmati rice or naan"
+     ]
+    }
+   ],
+   "steps": [
+    "On sauté, cook the onion in the oil for 5 minutes until soft. Add the garlic and ginger and stir for 1 minute.",
+    "Add the water and scrape the base clean so nothing sticks.",
+    "Add the chicken, then pour the jar of sauce over the top. Do not stir, which helps avoid a burn warning.",
+    "Cook on high pressure for 6 minutes. Let it release naturally for 5 minutes, then release the rest.",
+    "Check the chicken is cooked through (75°C). Stir in the cream and garam masala and simmer on sauté for 3 minutes.",
+    "Serve with rice or naan and coriander."
+   ],
+   "note": "Other brands work too. Use about one jar (400-450 g) of a tomato-based curry sauce.",
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.7,
+    "line": "twothirds",
+    "liquidMl": 500
+   }
+  },
+  {
+   "id": "chicken-cacciatore",
+   "style": "pressure-cooker",
+   "title": "Chicken cacciatore",
+   "diet": "chicken",
+   "cuisine": "Italian",
+   "prep": "20 min",
+   "pressure": "12 min, high",
+   "release": "Natural 5 min",
+   "total": "1 hr",
+   "blurb": "The hunter's braise: chicken, capsicum and mushrooms in a tomato and white wine sauce with olives.",
+   "ingredients": [
+    {
+     "group": "Braise",
+     "items": [
+      "{1.2} kg bone-in chicken thighs and drumsticks",
+      "{2} tbsp olive oil",
+      "{1} {onion|onions}, sliced",
+      "{1} red {capsicum|capsicums}, sliced",
+      "{1} yellow {capsicum|capsicums}, sliced",
+      "{250} g button mushrooms, quartered",
+      "{3} garlic {clove|cloves}, sliced",
+      "{2} tbsp tomato paste",
+      "{125} ml dry white wine",
+      "{400} g tin diced tomatoes",
+      "{125} ml chicken stock",
+      "{2} rosemary {sprig|sprigs}",
+      "{1} tsp dried oregano",
+      "{2} bay {leaf|leaves}"
+     ]
+    },
+    {
+     "group": "To finish",
+     "items": [
+      "{80} g black olives",
+      "{2} tbsp capers",
+      "Chopped parsley",
+      "Polenta, mash or crusty bread"
+     ]
+    }
+   ],
+   "steps": [
+    "Season the chicken. On sauté, brown it skin-side down in the oil in batches until golden. Set aside.",
+    "Cook the onion, capsicums and mushrooms in the same pot for 5 minutes. Add the garlic and tomato paste and cook for 2 minutes.",
+    "Pour in the wine, scrape the base clean and boil for 2 minutes.",
+    "Add the stock, tomatoes, rosemary, oregano and bay. Return the chicken, skin-side up.",
+    "Cook on high pressure for 12 minutes. Let it release naturally for 5 minutes, then release the rest.",
+    "Lift out the chicken and check it is cooked through (75°C). Remove the rosemary and bay.",
+    "Stir in the olives and capers and reduce the sauce on sauté for 8-10 minutes until thick. Return the chicken, scatter with parsley and serve."
+   ],
+   "note": "Swap the wine for extra stock if you prefer.",
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 2.4,
+    "line": "twothirds",
+    "liquidMl": 600
+   }
+  },
+  {
+   "id": "chicken-tinga",
+   "style": "pressure-cooker",
+   "title": "Chicken tinga",
+   "diet": "chicken",
+   "cuisine": "Mexican",
+   "prep": "20 min",
+   "pressure": "10 min, high",
+   "release": "Natural 10 min",
+   "total": "1 hr 15 min",
+   "blurb": "Smoky chipotle and tomato shredded chicken for tacos or tostadas.",
+   "ingredients": [
+    {
+     "group": "Tinga",
+     "items": [
+      "{1.2} kg chicken thigh fillets",
+      "{1} tbsp oil",
+      "{2} {onion|onions}, sliced",
+      "{4} garlic {clove|cloves}",
+      "{400} g tin whole tomatoes",
+      "{3} {chipotle|chipotles} in adobo, plus {2} tbsp sauce",
+      "{125} ml chicken stock",
+      "{2} tsp dried oregano",
+      "{1} tsp ground cumin",
+      "{2} bay {leaf|leaves}",
+      "{1} tsp salt"
+     ]
+    },
+    {
+     "group": "To serve",
+     "items": [
+      "Tostadas or warm tortillas",
+      "Shredded cabbage",
+      "Avocado",
+      "Crumbled feta",
+      "Sour cream",
+      "Coriander leaves",
+      "Lime wedges"
+     ]
+    }
+   ],
+   "steps": [
+    "Blend the tomatoes, chipotles, adobo sauce and garlic until smooth.",
+    "On sauté, cook the onion in the oil for 6 minutes until soft.",
+    "Add the stock and scrape the base clean. Add the blended sauce, oregano, cumin, bay and salt, then lay the whole chicken fillets on top.",
+    "Cook on high pressure for 10 minutes. Let it release naturally for 10 minutes, then release the rest.",
+    "Check the chicken is cooked through (75°C). Shred it in the pot with two forks and discard the bay.",
+    "Simmer on sauté for 10-12 minutes, stirring, until the sauce clings to the chicken. Add salt and lime juice to taste.",
+    "Serve on tostadas or in tortillas with cabbage, avocado, feta, sour cream and coriander."
+   ],
+   "note": "Check the chipotle tin for animal fat. Start with 2 chipotles if you prefer less heat.",
+   "servings": 6,
+   "cooker": {
+    "fillLitres": 2.3,
+    "line": "twothirds",
+    "liquidMl": 525
+   }
+  },
+  {
+   "id": "thai-green-chicken-curry",
+   "style": "pressure-cooker",
+   "title": "Thai green chicken curry",
+   "diet": "chicken",
+   "cuisine": "Thai",
+   "prep": "15 min",
+   "pressure": "5 min, high",
+   "release": "Quick",
+   "total": "40 min",
+   "blurb": "Jarred green curry paste, chicken pressure-cooked in minutes, then coconut milk and greens.",
+   "ingredients": [
+    {
+     "group": "Curry",
+     "items": [
+      "{1} tbsp oil",
+      "{100} g Thai green curry paste (Ayam or Maesri, about half a jar)",
+      "{800} g chicken thigh fillets, in 3 cm pieces",
+      "{375} ml chicken stock",
+      "{1} tbsp fish sauce",
+      "{2} tsp brown or palm sugar",
+      "{4} makrut lime {leaf|leaves} (optional)"
+     ]
+    },
+    {
+     "group": "After pressure cooking",
+     "items": [
+      "{400} ml coconut milk",
+      "{200} g green beans, trimmed and halved",
+      "{2} {zucchini|zucchinis}, in thick half-moons"
+     ]
+    },
+    {
+     "group": "To serve",
+     "items": [
+      "Basil leaves",
+      "Lime wedges",
+      "Steamed jasmine rice"
+     ]
+    }
+   ],
+   "steps": [
+    "On sauté, fry the curry paste in the oil for 2 minutes until fragrant.",
+    "Add the stock and scrape the base clean. Add the chicken, fish sauce, sugar and lime leaves and stir.",
+    "Cook on high pressure for 5 minutes, then quick release.",
+    "Check the chicken is cooked through (75°C). Stir in the coconut milk, green beans and zucchini.",
+    "Simmer on sauté for 5-6 minutes until the vegetables are just tender.",
+    "Taste and add lime juice or a little more sugar or fish sauce. Scatter with basil and serve with rice."
+   ],
+   "note": "Pastes vary a lot in heat and saltiness, so taste before adding extra fish sauce. Coconut milk goes in after pressure cooking so it doesn't split.",
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.5,
+    "line": "twothirds",
+    "liquidMl": 375
+   }
+  },
+  {
+   "id": "chicken-biryani",
+   "style": "pressure-cooker",
+   "title": "Chicken biryani",
+   "diet": "chicken",
+   "cuisine": "Indian",
+   "prep": "20 min + 30 min marinade",
+   "pressure": "4 min, high",
+   "release": "Natural 10 min",
+   "total": "1 hr 20 min",
+   "blurb": "Yoghurt-marinated chicken with a jarred curry paste, and basmati cooked on top in one pot.",
+   "ingredients": [
+    {
+     "group": "Chicken",
+     "items": [
+      "{800} g chicken thigh fillets, in 4 cm pieces",
+      "{150} g Greek yoghurt",
+      "{100} g Patak's rogan josh curry paste (about a third of a jar)",
+      "{1} tbsp lemon juice",
+      "{1} tsp salt"
+     ]
+    },
+    {
+     "group": "Rice",
+     "items": [
+      "{300} g basmati rice",
+      "{30} g butter or ghee",
+      "{2} {onion|onions}, thinly sliced",
+      "{1} cinnamon {stick|sticks}",
+      "{4} cardamom {pod|pods}",
+      "{4} whole cloves",
+      "{1} bay {leaf|leaves}",
+      "{375} ml water"
+     ]
+    },
+    {
+     "group": "To serve",
+     "items": [
+      "Mint and coriander leaves",
+      "Lemon wedges",
+      "Yoghurt or raita"
+     ]
+    }
+   ],
+   "steps": [
+    "Mix the chicken with the yoghurt, curry paste, lemon juice and salt. Marinate for at least 30 minutes.",
+    "Meanwhile, rinse the rice until the water runs clear, then soak in cold water for 30 minutes. Drain well.",
+    "On sauté, melt the butter and fry the onions for 12-15 minutes until deep golden. Lift out half for the top.",
+    "Add the cinnamon, cardamom, cloves and bay and stir for 30 seconds. Add the chicken and marinade in an even layer, then pour in the water and scrape the base clean around the edges.",
+    "Spoon the drained rice evenly over the top and level it. Do not stir.",
+    "Cook on high pressure for 4 minutes. Let it release naturally for 10 minutes, then release the rest.",
+    "Check the chicken is cooked through (75°C). Fold gently from the bottom with a fork and rest for 5 minutes.",
+    "Top with the reserved onions, mint and coriander and serve with lemon and yoghurt."
+   ],
+   "note": "Check the curry paste label: some brands contain animal fat. Biryani pastes and kits (such as Spice Tailor or Daawat) also work. Follow the paste jar for amounts.",
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.9,
+    "line": "half",
+    "liquidMl": 375
+   }
+  },
+  {
+   "id": "chicken-tagine",
+   "style": "pressure-cooker",
+   "title": "Chicken tagine",
+   "diet": "chicken",
+   "cuisine": "Moroccan",
+   "prep": "15 min",
+   "pressure": "8 min, high",
+   "release": "Natural 5 min",
+   "total": "50 min",
+   "blurb": "A sweet, herby jarred tagine sauce with chicken, carrots and chickpeas. Serve over couscous.",
+   "ingredients": [
+    {
+     "group": "Tagine",
+     "items": [
+      "{800} g chicken thigh fillets, in 4 cm pieces",
+      "{1} tbsp olive oil",
+      "{1} {onion|onions}, sliced",
+      "{2} {carrot|carrots}, in thick rounds",
+      "{400} g tin chickpeas, drained",
+      "{425} g Al'Fez Moroccan chicken tagine simmer sauce (1 jar)",
+      "{150} ml water",
+      "{1} tsp ground cumin"
+     ]
+    },
+    {
+     "group": "To finish",
+     "items": [
+      "{80} g green olives",
+      "{1} tbsp chopped preserved lemon rind",
+      "Coriander leaves",
+      "Couscous"
+     ]
+    }
+   ],
+   "steps": [
+    "On sauté, soften the onion in the oil for 5 minutes. Add the cumin and the chicken and stir for 2 minutes.",
+    "Add the carrots and chickpeas, then the water, and scrape the base clean.",
+    "Pour the jar of sauce over the top. Do not stir.",
+    "Cook on high pressure for 8 minutes. Let it release naturally for 5 minutes, then release the rest.",
+    "Check the chicken is cooked through (75°C). Stir in the olives and preserved lemon and simmer on sauté for 3 minutes.",
+    "Serve over couscous with coriander."
+   ],
+   "note": "Jar sizes vary by brand, so use one jar of roughly 400-450 g.",
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 1.6,
+    "line": "twothirds",
+    "liquidMl": 500
+   }
+  },
+  {
+   "id": "chicken-white-bean-stew",
+   "style": "pressure-cooker",
+   "title": "Chicken and white bean stew",
+   "diet": "chicken",
+   "cuisine": "Rustic",
+   "prep": "15 min",
+   "pressure": "10 min, high",
+   "release": "Natural 10 min",
+   "total": "55 min",
+   "blurb": "Rosemary and garlic chicken with cannellini beans and kale, finished with lemon.",
+   "ingredients": [
+    {
+     "group": "Stew",
+     "items": [
+      "{1} tbsp olive oil",
+      "{1} {onion|onions}, diced",
+      "{2} {carrot|carrots}, diced",
+      "{2} celery {stalk|stalks}, diced",
+      "{4} garlic {clove|cloves}, sliced",
+      "{1} kg bone-in chicken thighs, skin removed",
+      "{500} ml chicken stock",
+      "{2} rosemary {sprig|sprigs}",
+      "{2} bay {leaf|leaves}"
+     ]
+    },
+    {
+     "group": "After pressure cooking",
+     "items": [
+      "{800} g tinned cannellini beans (2 tins), drained and rinsed",
+      "{100} g kale, stalks removed, shredded",
+      "{1} {lemon|lemons}, juiced",
+      "Chopped parsley",
+      "Crusty bread"
+     ]
+    }
+   ],
+   "steps": [
+    "On sauté, soften the onion, carrot and celery in the oil for 5 minutes. Add the garlic and stir for 1 minute.",
+    "Add the stock and scrape the base clean. Add the chicken, rosemary and bay.",
+    "Cook on high pressure for 10 minutes. Let it release naturally for 10 minutes, then release the rest.",
+    "Lift out the chicken, check it is cooked through (75°C), then shred it and discard the bones. Remove the rosemary and bay.",
+    "Add the beans and kale and simmer on sauté for 6 minutes. Mash a few beans against the side to thicken.",
+    "Return the chicken, add lemon juice, salt and pepper to taste and scatter with parsley. Serve with bread."
+   ],
+   "servings": 4,
+   "cooker": {
+    "fillLitres": 2.0,
+    "line": "twothirds",
+    "liquidMl": 500
+   }
   }
  ]
 }
