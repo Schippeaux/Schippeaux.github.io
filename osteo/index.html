@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Osteo exercises</title>
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15171a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Osteo">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--fg:#1d2326;--dim:#5d676b;--line:#e2ded4;--acc:#e0592a;--band:#2c7a7b;--fig:#2a3236;}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1e2226;--fg:#eceae4;--dim:#9aa3a6;--line:#2c3237;--acc:#ff7a4a;--band:#4fd1c5;--fig:#d8dcdc;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 40px}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px}
+.home{color:var(--dim);text-decoration:none;font-size:14px}
+h1{font-size:28px;margin:10px 0 6px;letter-spacing:-.01em}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0 22px}
+.intro b{color:var(--acc)}
+.intro p{margin:.3em 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 18px}
+.card header{display:flex;gap:12px;align-items:center}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:grid;place-items:center}
+h2{font-size:19px;margin:0;line-height:1.25}
+.meta{margin:2px 0 0;color:var(--dim);font-size:14px}
+.fig{width:100%;height:auto;display:block;margin:12px 0 4px;background:color-mix(in srgb,var(--bg) 70%,var(--card));border-radius:12px}
+.fig .sep{stroke:var(--line);stroke-width:1.5;stroke-dasharray:4 4}
+.fig .cap{fill:var(--dim);font:600 10px -apple-system,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.fig .bd{stroke:var(--fig);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.fig .bd2{stroke:var(--fig);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.fig .bd3{stroke:var(--fig);stroke-width:3;stroke-linecap:round;fill:none}
+.fig .acc{stroke:var(--acc)}
+.fig .hd{fill:var(--fig)}
+.fig .bd-fill{fill:var(--fig);opacity:.85}
+.fig .hl{fill:var(--acc);opacity:.9}
+.fig .hl-solid{fill:var(--acc)}
+.fig .gd{stroke:var(--line);stroke-width:3;stroke-linecap:round}
+.fig .eq{stroke:var(--dim);stroke-width:5;stroke-linecap:round}
+.fig .eq-dot{fill:var(--dim)}
+.fig .eq-fill{fill:var(--dim)}
+.fig .band{stroke:var(--band);stroke-width:3;stroke-linecap:round;fill:none;stroke-dasharray:7 3}
+.fig .ar{stroke:var(--acc);stroke-width:3;stroke-linecap:round}
+.fig-note{font-size:12px;color:var(--dim);margin:0 0 6px}
+.cues{margin:8px 0 10px;padding-left:20px}
+.cues li{margin:4px 0}
+.cues b{color:var(--acc)}
+.sets{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px;color:var(--dim);font-size:14px}
+.sets label{position:relative;cursor:pointer}
+.sets input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.sets i{display:block;width:30px;height:30px;border-radius:50%;border:2px solid var(--line)}
+.sets input:checked+i{background:var(--band);border-color:var(--band)}
+.sets input:checked+i::after{content:"";display:block;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:translate(9px,3px) rotate(45deg)}
+.reset{background:none;border:1px solid var(--line);color:var(--dim);border-radius:10px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+footer{color:var(--dim);font-size:13px;margin-top:18px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0592a"/></marker></defs></svg>
+<div class="wrap">
+  <a class="home" href="../">&larr; Home</a>
+  <h1>Osteo exercises</h1>
+  <div class="intro">
+    <p>Complete <b>3 sets of 10 repetitions</b> of each exercise.</p>
+    <p><b>Progression:</b> start with Theraband resistance, then progress to the cable machine as strength and control improve.</p>
+  </div>
+  
+  <article class="card" id="ex1">
+    <header><span class="num">1</span><div><h2>Scapular pull-ups</h2><p class="meta">3 × 10 &middot; Shoulder blade control</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Scapular pull-up: hang, then lift body slightly by drawing shoulder blades down" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><line x1="22" y1="20" x2="128" y2="20" class="eq"/><polyline points="50,20 56,50" class="bd"/><polyline points="100,20 94,50" class="bd"/><polyline points="56,50 94,50" class="bd"/><circle cx="75" cy="36" r="10" class="hd"/><polyline points="75,50 75,105" class="bd"/><polyline points="75,105 65,142" class="bd"/><polyline points="75,105 85,142" class="bd"/><circle cx="56" cy="50" r="5" class="hl"/><circle cx="94" cy="50" r="5" class="hl"/><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><line x1="22" y1="20" x2="128" y2="20" class="eq"/><polyline points="50,20 56,40" class="bd"/><polyline points="100,20 94,40" class="bd"/><polyline points="56,40 94,40" class="bd"/><circle cx="75" cy="26" r="10" class="hd"/><polyline points="75,40 75,95" class="bd"/><polyline points="75,95 65,132" class="bd"/><polyline points="75,95 85,132" class="bd"/><circle cx="56" cy="40" r="5" class="hl"/><circle cx="94" cy="40" r="5" class="hl"/><line x1="125" y1="70" x2="125" y2="45" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Hang from a pull-up bar, arms straight, hands shoulder-width apart.</li><li>Without bending your elbows, gently move your shoulder blades <b>downwards</b> to lift your body slightly.</li><li>Keep your upper trapezius relaxed. Don't shrug.</li><li>Make sure the <b>right shoulder blade is actively engaging</b> throughout.</li><li>Slowly return to the start.</li></ul>
+    <div class="sets" data-ex="1" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <article class="card" id="ex2">
+    <header><span class="num">2</span><div><h2>Seated rows</h2><p class="meta">3 × 10 &middot; Mid-back / shoulder blade retraction</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Seated row: pull elbows back toward the ribs" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><line x1="10" y1="132" x2="140" y2="132" class="gd"/><circle cx="48" cy="50" r="10" class="hd"/><polyline points="48,62 48,118" class="bd"/><polyline points="48,118 95,118 122,126" class="bd"/><circle cx="142" cy="82" r="5" class="eq-dot"/><polyline points="48,70 80,78 104,82" class="bd"/><polyline points="104,82 142,82" class="band"/><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><line x1="10" y1="132" x2="140" y2="132" class="gd"/><circle cx="48" cy="50" r="10" class="hd"/><polyline points="48,62 48,118" class="bd"/><polyline points="48,118 95,118 122,126" class="bd"/><circle cx="142" cy="82" r="5" class="eq-dot"/><polyline points="48,70 40,94 78,90" class="bd"/><polyline points="78,90 142,82" class="band"/><circle cx="48" cy="76" r="5" class="hl"/><line x1="100" y1="60" x2="70" y2="60" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Sit upright, arms extended in front, holding a Theraband.</li><li>Gently pull your elbows back towards your ribs.</li><li>Aim for a gentle movement of the shoulder blades towards each other.</li><li>Don't pull the elbows too far behind you, or let the shoulder blades tip forwards or backwards.</li><li>Slowly return to the start.</li></ul>
+    <div class="sets" data-ex="2" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <article class="card" id="ex3">
+    <header><span class="num">3</span><div><h2>Banded pull-aparts</h2><p class="meta">3 × 10 &middot; Rear shoulder / upper back</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Banded pull-aparts: draw hands apart with arms straight" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><circle cx="75" cy="34" r="10" class="hd"/><polyline points="75,58 75,112" class="bd"/><polyline points="75,112 64,146" class="bd"/><polyline points="75,112 86,146" class="bd"/><polyline points="62,62 88,62" class="bd"/><polyline points="62,62 55,66" class="bd"/><polyline points="88,62 95,66" class="bd"/><polyline points="55,66 95,66" class="band"/><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><circle cx="75" cy="34" r="10" class="hd"/><polyline points="75,58 75,112" class="bd"/><polyline points="75,112 64,146" class="bd"/><polyline points="75,112 86,146" class="bd"/><polyline points="62,62 88,62" class="bd"/><polyline points="62,62 20,66" class="bd"/><polyline points="88,62 130,66" class="bd"/><polyline points="20,66 130,66" class="band"/><line x1="118" y1="46" x2="136" y2="46" class="ar" marker-end="url(#ah)"/><line x1="32" y1="46" x2="14" y2="46" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Hold a Theraband in front of you at shoulder height, arms straight.</li><li>Pull the band apart by moving your hands outwards.</li><li>Keep it controlled, <b>without actively squeezing</b> your shoulder blades together.</li><li>Slowly return to the start.</li></ul>
+    <div class="sets" data-ex="3" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <article class="card" id="ex4">
+    <header><span class="num">4</span><div><h2>Single-arm shoulder external rotation</h2><p class="meta">3 × 10 each side &middot; Rotator cuff</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Shoulder external rotation: elbow at 90 degrees, rotate forearm outwards" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><text x="75" y="22" class="cap" text-anchor="middle">top view</text><rect x="6" y="88" width="8" height="26" rx="2" class="eq-fill"/><ellipse cx="72" cy="112" rx="40" ry="17" class="bd-fill"/><circle cx="72" cy="112" r="9" class="hd"/><polyline points="112,108 122,100" class="bd"/><polyline points="122,100 90,102" class="bd"/><polyline points="14,101 90,102" class="band"/><circle cx="122" cy="100" r="3.5" class="hl-solid"/><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><text x="75" y="22" class="cap" text-anchor="middle">top view</text><rect x="6" y="88" width="8" height="26" rx="2" class="eq-fill"/><ellipse cx="72" cy="112" rx="40" ry="17" class="bd-fill"/><circle cx="72" cy="112" r="9" class="hd"/><polyline points="112,108 122,100" class="bd"/><polyline points="122,100 136,68" class="bd"/><polyline points="14,101 136,68" class="band"/><circle cx="122" cy="100" r="3.5" class="hl-solid"/><line x1="100" y1="60" x2="126" y2="40" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Attach a Theraband at about elbow height.</li><li>Stand side-on to the band, holding it with one hand, elbow bent to 90°.</li><li>Keep a small gap between elbow and torso rather than squeezing it tightly to your side.</li><li>Rotate your forearm outwards, keeping the elbow relatively steady.</li><li>Slowly return to the start.</li></ul>
+    <div class="sets" data-ex="4" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <article class="card" id="ex5">
+    <header><span class="num">5</span><div><h2>Prone neck lifts</h2><p class="meta">3 × 10 &middot; Deep neck flexors</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Prone neck lift: tuck chin and lift head slightly" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><line x1="6" y1="132" x2="144" y2="132" class="gd"/><line x1="14" y1="123" x2="62" y2="123" class="bd"/><line x1="62" y1="121" x2="104" y2="121" class="bd" style="stroke-width:13"/><circle cx="118" cy="118" r="10" class="hd"/><polyline points="108,121 112,121.0" class="bd"/><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><line x1="6" y1="132" x2="144" y2="132" class="gd"/><line x1="14" y1="123" x2="62" y2="123" class="bd"/><line x1="62" y1="121" x2="104" y2="121" class="bd" style="stroke-width:13"/><circle cx="118" cy="106" r="10" class="hd"/><polyline points="108,121 112,113.8" class="bd"/><circle cx="110" cy="112" r="5" class="hl"/><line x1="132" y1="100" x2="132" y2="76" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Lie face down, forehead resting comfortably towards the floor.</li><li>Gently tuck your tailbone and draw your belly button towards your spine.</li><li>Gently tuck your chin and lengthen through the back of your neck.</li><li>Slowly lift your head slightly off the floor, neck neutral.</li><li>Hold briefly, then lower slowly.</li></ul>
+    <div class="sets" data-ex="5" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <article class="card" id="ex6">
+    <header><span class="num">6</span><div><h2>Prone arm raises</h2><p class="meta">3 × 10 &middot; Back of shoulders / mid-back</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Prone arm raise: arms by your sides, lift gently off the floor" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><line x1="6" y1="132" x2="144" y2="132" class="gd"/><line x1="14" y1="123" x2="62" y2="123" class="bd"/><line x1="62" y1="121" x2="104" y2="121" class="bd" style="stroke-width:13"/><circle cx="118" cy="118" r="10" class="hd"/><polyline points="108,121 112,121.0" class="bd"/><polyline points="98,121 60,124" class="bd2"/><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><line x1="6" y1="132" x2="144" y2="132" class="gd"/><line x1="14" y1="123" x2="62" y2="123" class="bd"/><line x1="62" y1="121" x2="104" y2="121" class="bd" style="stroke-width:13"/><circle cx="118" cy="114" r="10" class="hd"/><polyline points="108,121 112,118.6" class="bd"/><polyline points="98,121 60,106" class="bd2"/><circle cx="98" cy="118" r="5" class="hl"/><line x1="46" y1="100" x2="46" y2="76" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Lie face down, arms resting by your sides.</li><li>Do the raises with palms facing <b>up</b>, then repeat with palms facing <b>down</b>.</li><li>Gently lift your arms off the floor with control.</li><li>You can also lift your head slightly if comfortable.</li><li>Avoid shrugging or arching your lower back excessively.</li></ul>
+    <div class="sets" data-ex="6" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <article class="card" id="ex7">
+    <header><span class="num">7</span><div><h2>Prone Y raises</h2><p class="meta">3 × 10 &middot; Lower trapezius</p></div></header>
+    <svg viewBox="0 0 300 172" role="img" aria-label="Prone Y raise: arms in a Y, thumbs up, lift off the floor" class="fig"><line x1="150" y1="10" x2="150" y2="150" class="sep"/><g transform="translate(0,0)"><line x1="6" y1="132" x2="144" y2="132" class="gd"/><line x1="40" y1="123" x2="76" y2="123" class="bd"/><line x1="76" y1="121" x2="104" y2="121" class="bd" style="stroke-width:13"/><circle cx="104" cy="122" r="9" class="hd"/><polyline points="92,121 138,121" class="bd2"/><line x1="138" y1="121" x2="138" y2="112" class="bd3 acc"/><g transform="translate(14,6)" opacity=".85"><text x="22" y="9" class="cap" text-anchor="middle">top view</text><circle cx="22" cy="36" r="4" class="hd"/><line x1="22" y1="40" x2="22" y2="66" class="bd3"/><line x1="22" y1="40" x2="9" y2="22" class="bd3 acc"/><line x1="22" y1="40" x2="35" y2="22" class="bd3 acc"/></g><text x="75" y="166" class="cap" text-anchor="middle">Start</text></g><g transform="translate(150,0)"><line x1="6" y1="132" x2="144" y2="132" class="gd"/><line x1="40" y1="123" x2="76" y2="123" class="bd"/><line x1="76" y1="121" x2="104" y2="121" class="bd" style="stroke-width:13"/><circle cx="104" cy="122" r="9" class="hd"/><polyline points="92,121 138,95" class="bd2"/><line x1="138" y1="95" x2="138" y2="86" class="bd3 acc"/><circle cx="96" cy="116" r="5" class="hl"/><line x1="120" y1="70" x2="120" y2="48" class="ar" marker-end="url(#ah)"/><text x="75" y="166" class="cap" text-anchor="middle">Finish</text></g></svg>
+    <ul class="cues"><li>Lie face down, arms extended overhead in a Y (about 45° from your head).</li><li>Keep your forehead resting on the floor throughout.</li><li>Point your thumbs towards the ceiling.</li><li>Gently lift your arms off the floor, focusing on the <b>lower trapezius</b>.</li><li>Keep shoulders away from your ears. Don't shrug.</li><li>Slowly lower back to the start.</li></ul>
+    <div class="sets" data-ex="7" aria-label="Sets done">
+      <span>Sets done</span>
+      <label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label><label><input type="checkbox"><i></i></label>
+    </div>
+  </article>
+  <p><button class="reset" id="reset">Reset ticks</button></p>
+  <footer>Program from Elevate Osteopathy, 18 Dec 2026. Diagrams are simplified sketches of the start and finish positions (teal dashed line = band, orange = muscles to engage). Follow your osteopath's demonstration and the written cues if they differ.</footer>
+</div>
+<script>
+(function(){
+  var K="osteo:sets", st={};
+  try{st=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
+  var boxes=document.querySelectorAll(".sets");
+  boxes.forEach(function(s){
+    var id=s.dataset.ex, cb=s.querySelectorAll("input");
+    cb.forEach(function(c,i){
+      c.checked=!!(st[id]&&st[id][i]);
+      c.addEventListener("change",function(){
+        st[id]=Array.prototype.map.call(cb,function(x){return x.checked});
+        try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}
+      });
+    });
+  });
+  document.getElementById("reset").onclick=function(){
+    st={};try{localStorage.removeItem(K)}catch(e){}
+    document.querySelectorAll(".sets input").forEach(function(c){c.checked=false});
+  };
+})();
+</script>
+</body>
+</html>
